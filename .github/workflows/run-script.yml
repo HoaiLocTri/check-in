@@ -38,4 +38,4 @@ jobs:
 
       # Step 4: Run your Node.js script
       - name: Run script
-        run: node server.js
+        run: node /server.js
